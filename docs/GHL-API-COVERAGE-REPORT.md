@@ -1,30 +1,30 @@
 # GHL API Coverage Report
 
-Generated from official GHL docs commit: 0af86a4
+Generated from official GHL docs commit: a9cb995
 
 ## Source Snapshot
 
 - Official docs repo: https://github.com/GoHighLevel/highlevel-api-docs.git
 - Docs checkout: `tmp/highlevel-api-docs`
-- Docs commit: `0af86a4cbd48c66a4071c7e509d1079f9f10ed17`
-- Docs tag/description: `0af86a4`
-- Official endpoint references parsed: 1221
-- Local endpoint references parsed: 1137
+- Docs commit: `a9cb995ac98740f23d31d3543d8827b6733e41da`
+- Docs tag/description: `a9cb995`
+- Official endpoint references parsed: 1784
+- Local endpoint references parsed: 1682
 - Registered tool modules discovered: 49
 - Local TypeScript files scanned: 56
 
 ## Coverage Summary
 
-- Current/default v3 unique official endpoints: 661
-- Legacy v2 compatibility unique official endpoints: 590
-- Dual-generation unique official endpoint union: 681
-- Unique local endpoints: 926
-- Current v3 exact-match coverage: 661 / 661 (100%)
-- Legacy v2 exact-match coverage: 590 / 590 (100%)
-- Dual-generation exact-match coverage: 681 / 681 (100%)
+- Current/default v3 unique official endpoints: 1066
+- Legacy v2 compatibility unique official endpoints: 758
+- Dual-generation unique official endpoint union: 1071
+- Unique local endpoints: 1305
+- Current v3 exact-match coverage: 1066 / 1066 (100%)
+- Legacy v2 exact-match coverage: 758 / 758 (100%)
+- Dual-generation exact-match coverage: 1071 / 1071 (100%)
 - Likely missing current v3 official endpoints: 0
-- Potential current-v3 local-only/deprecated/private endpoints: 265
-- Potential dual-generation local-only/deprecated/private endpoints: 245
+- Potential current-v3 local-only/deprecated/private endpoints: 239
+- Potential dual-generation local-only/deprecated/private endpoints: 234
 
 Only files reachable from modules registered by `ToolRegistry` are counted as hand-written coverage. Exact matching is intentionally conservative. Dynamic path generation, aliases, and compatibility wrappers may create false positives, but this gives us a repeatable first-pass map.
 
@@ -42,38 +42,51 @@ Only files reachable from modules registered by `ToolRegistry` are counted as ha
 
 | App area | Official endpoints | Exact local matches | Missing |
 | --- | ---: | ---: | ---: |
-| ad-publishing | 95 | 95 | 0 |
+| ad-publishing | 96 | 96 | 0 |
+| emails | 61 | 61 | 0 |
 | calendars | 59 | 59 | 0 |
-| social-planner | 45 | 45 | 0 |
+| social-planner | 54 | 54 | 0 |
+| events-management | 45 | 45 | 0 |
+| projects | 45 | 45 | 0 |
+| opportunities | 43 | 43 | 0 |
+| courses | 42 | 42 | 0 |
 | invoices | 42 | 42 | 0 |
-| locations | 32 | 32 | 0 |
-| contacts | 31 | 31 | 0 |
-| conversations | 30 | 30 | 0 |
+| locations | 40 | 40 | 0 |
+| contacts | 33 | 33 | 0 |
+| affiliate-manager | 32 | 32 | 0 |
+| clientportal-ai | 29 | 29 | 0 |
 | products | 27 | 27 | 0 |
-| saas | 25 | 25 | 0 |
-| emails | 23 | 23 | 0 |
+| voice-ai | 25 | 25 | 0 |
+| brand-boards | 23 | 23 | 0 |
 | payments | 23 | 23 | 0 |
-| social-media-posting | 20 | 20 | 0 |
+| conversations | 22 | 22 | 0 |
+| knowledge-base | 19 | 19 | 0 |
+| social-listening | 19 | 19 | 0 |
+| ticketing | 19 | 19 | 0 |
+| agent-studio | 18 | 18 | 0 |
 | store | 18 | 18 | 0 |
-| opportunities | 16 | 16 | 0 |
-| knowledge-base | 14 | 14 | 0 |
-| conversation-ai | 12 | 12 | 0 |
-| agent-studio | 11 | 11 | 0 |
-| brand-boards | 11 | 11 | 0 |
-| voice-ai | 11 | 11 | 0 |
+| conversation-ai | 17 | 17 | 0 |
+| saas | 17 | 17 | 0 |
+| self-healing | 15 | 15 | 0 |
+| performance-ai | 14 | 14 | 0 |
+| links | 13 | 13 | 0 |
+| saas-api | 13 | 13 | 0 |
+| workflows | 11 | 11 | 0 |
 | associations | 10 | 10 | 0 |
-| marketplace | 9 | 9 | 0 |
+| marketplace | 10 | 10 | 0 |
 | objects | 9 | 9 | 0 |
-| chat-widget | 8 | 8 | 0 |
+| reputation | 9 | 9 | 0 |
+| wallet | 9 | 9 | 0 |
+| blogs | 8 | 8 | 0 |
 | custom-fields | 8 | 8 | 0 |
-| blogs | 7 | 7 | 0 |
+| chat-widget | 7 | 7 | 0 |
 | funnels | 7 | 7 | 0 |
 | medias | 7 | 7 | 0 |
-| links | 6 | 6 | 0 |
+| countdown-timer | 6 | 6 | 0 |
+| notes | 6 | 6 | 0 |
 | users | 6 | 6 | 0 |
 | businesses | 5 | 5 | 0 |
 | custom-menus | 5 | 5 | 0 |
-| affiliate-manager | 4 | 4 | 0 |
 | phone-system | 4 | 4 | 0 |
 | proposals | 4 | 4 | 0 |
 | snapshots | 4 | 4 | 0 |
@@ -82,9 +95,8 @@ Only files reachable from modules registered by `ToolRegistry` are counted as ha
 | surveys | 2 | 2 | 0 |
 | campaigns | 1 | 1 | 0 |
 | companies | 1 | 1 | 0 |
-| courses | 1 | 1 | 0 |
 | email-isv | 1 | 1 | 0 |
-| workflows | 1 | 1 | 0 |
+| files | 1 | 1 | 0 |
 
 ## High-Priority Missing Official Endpoints
 
@@ -99,33 +111,19 @@ These deserve manual review because they may be legacy, private, renamed, or sim
 - `DELETE /campaigns/{param}` — src/tools/campaigns-tools.ts — makeRequest
 - `DELETE /contacts/{param}/campaigns` — src/clients/ghl-api-client.ts — axiosInstance
 - `DELETE /contacts/{contactId}/campaigns/removeAll` — src/tools/official-spec-endpoints.json — official-spec-generated
-- `DELETE /emails/public/v2/locations/{param}/campaigns/{param}` — src/tools/email-tools.ts — makeRequest
-- `DELETE /emails/public/v2/locations/{locationId}/templates/{templateId}` — src/tools/official-spec-endpoints.json — official-spec-generated
 - `GET /affiliates/campaigns` — src/tools/affiliates-tools.ts — makeRequest
 - `GET /affiliates/campaigns/{param}` — src/tools/affiliates-tools.ts — makeRequest
 - `GET /campaigns/scheduled-messages` — src/tools/campaigns-tools.ts — makeRequest
 - `GET /campaigns/{param}` — src/tools/campaigns-tools.ts — makeRequest
 - `GET /campaigns/{param}/recipients` — src/tools/campaigns-tools.ts — makeRequest
 - `GET /campaigns/{param}/stats` — src/tools/campaigns-tools.ts — makeRequest
-- `GET /emails/public/v2/locations/{param}/campaigns/bulk-actions` — src/tools/email-tools.ts — makeRequest
-- `GET /emails/public/v2/locations/{param}/campaigns/emails` — src/tools/email-tools.ts — makeRequest
-- `GET /emails/public/v2/locations/{locationId}/campaigns/stats/{source}/{sourceId}` — src/tools/official-spec-endpoints.json — official-spec-generated
-- `GET /emails/public/v2/locations/{param}/campaigns/workflows` — src/tools/email-tools.ts — makeRequest
-- `GET /emails/public/v2/locations/{locationId}/templates` — src/tools/official-spec-endpoints.json — official-spec-generated
 - `GET /reporting/emails` — src/tools/reporting-tools.ts — makeRequest
 - `GET /users/` — src/tools/official-spec-endpoints.json — official-spec-generated
-- `PATCH /emails/public/v2/locations/{param}/campaigns/{param}` — src/tools/email-tools.ts — makeRequest
-- `PATCH /emails/public/v2/locations/{locationId}/templates/{templateId}` — src/tools/official-spec-endpoints.json — official-spec-generated
 - `POST /affiliates/campaigns` — src/tools/affiliates-tools.ts — makeRequest
 - `POST /campaigns/` — src/tools/campaigns-tools.ts — makeRequest
 - `POST /campaigns/{param}/pause` — src/tools/campaigns-tools.ts — makeRequest
 - `POST /campaigns/{param}/resume` — src/tools/campaigns-tools.ts — makeRequest
 - `POST /campaigns/{param}/start` — src/tools/campaigns-tools.ts — makeRequest
-- `POST /emails/public/v2/locations/{param}/campaigns/email-campaign` — src/tools/email-tools.ts — makeRequest
-- `POST /emails/public/v2/locations/{param}/campaigns/{param}/schedule` — src/tools/email-tools.ts — makeRequest
-- `POST /emails/public/v2/locations/{locationId}/templates` — src/tools/official-spec-endpoints.json — official-spec-generated
-- `POST /emails/public/v2/locations/{locationId}/templates/folders` — src/tools/official-spec-endpoints.json — official-spec-generated
-- `POST /emails/public/v2/locations/{locationId}/templates/import` — src/tools/official-spec-endpoints.json — official-spec-generated
 - `PUT /affiliates/campaigns/{param}` — src/tools/affiliates-tools.ts — makeRequest
 - `PUT /campaigns/{param}` — src/tools/campaigns-tools.ts — makeRequest
 

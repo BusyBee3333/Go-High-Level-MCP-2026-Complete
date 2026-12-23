@@ -6,13 +6,13 @@ This report heuristically groups every endpoint reference in `comparison.localOn
 
 ## Summary
 
-- Current-v3 local-only endpoint references: 265
+- Current-v3 local-only endpoint references: 239
 - Official but scanner-missed candidates: 24
-- Known legacy v2 live-docs supplements: 14
-- Legacy but still useful: 141
+- Known legacy v2 live-docs supplements: 0
+- Legacy but still useful: 130
 - Private/internal and unstable: 55
 - Deprecated or compatibility aliases: 18
-- Needs manual review: 13
+- Needs manual review: 12
 
 ## Official But Scanner-Missed Candidates
 
@@ -47,20 +47,7 @@ These are pattern-based candidates only. Check them against current live docs be
 
 These Email V2 routes are already tracked as legacy live-docs supplements for `GHL_API_GENERATION=v2`. They remain local-only relative to the current-v3 surface by design; their presence here does not mean the scanner missed them.
 
-- `DELETE /emails/public/v2/locations/{param}/campaigns/{param}` (src/tools/email-tools.ts)
-- `DELETE /emails/public/v2/locations/{locationId}/templates/{templateId}` (src/tools/official-spec-endpoints.json)
-- `GET /emails/public/v2/locations/{param}/campaigns/bulk-actions` (src/tools/email-tools.ts)
-- `GET /emails/public/v2/locations/{param}/campaigns/emails` (src/tools/email-tools.ts)
-- `GET /emails/public/v2/locations/{locationId}/campaigns/stats/{source}/{sourceId}` (src/tools/official-spec-endpoints.json)
-- `GET /emails/public/v2/locations/{param}/campaigns/workflows` (src/tools/email-tools.ts)
-- `GET /emails/public/v2/locations/{locationId}/templates` (src/tools/official-spec-endpoints.json)
-- `PATCH /emails/public/v2/locations/{param}/campaigns/{param}` (src/tools/email-tools.ts)
-- `PATCH /emails/public/v2/locations/{locationId}/templates/{templateId}` (src/tools/official-spec-endpoints.json)
-- `POST /emails/public/v2/locations/{param}/campaigns/email-campaign` (src/tools/email-tools.ts)
-- `POST /emails/public/v2/locations/{param}/campaigns/{param}/schedule` (src/tools/email-tools.ts)
-- `POST /emails/public/v2/locations/{locationId}/templates` (src/tools/official-spec-endpoints.json)
-- `POST /emails/public/v2/locations/{locationId}/templates/folders` (src/tools/official-spec-endpoints.json)
-- `POST /emails/public/v2/locations/{locationId}/templates/import` (src/tools/official-spec-endpoints.json)
+- None
 
 ## Legacy But Still Useful
 
@@ -76,7 +63,6 @@ These are heuristic compatibility candidates. Verify actual availability and usa
 - `DELETE /courses/{param}/enrollments/{param}` (src/tools/courses-tools.ts)
 - `DELETE /courses/{param}/posts/{param}` (src/tools/courses-tools.ts)
 - `DELETE /funnels/{param}/redirect/{param}` (src/tools/funnels-tools.ts)
-- `DELETE /notes/{param}` (src/tools/notes-tools.ts)
 - `DELETE /reputation/platforms/{param}` (src/tools/reputation-tools.ts)
 - `DELETE /reputation/reviews/{param}/reply` (src/tools/reputation-tools.ts)
 - `DELETE /templates/sms/{param}` (src/tools/templates-tools.ts)
@@ -86,7 +72,6 @@ These are heuristic compatibility candidates. Verify actual availability and usa
 - `DELETE /templates/whatsapp/{param}` (src/tools/templates-tools.ts)
 - `DELETE /triggers/{param}` (src/tools/triggers-tools.ts)
 - `DELETE /webhooks/{param}` (src/tools/webhooks-tools.ts)
-- `DELETE /workflows/{param}` (src/tools/workflow-tools.ts)
 - `GET /affiliates/` (src/tools/affiliates-tools.ts)
 - `GET /affiliates/payouts` (src/tools/affiliates-tools.ts)
 - `GET /affiliates/referrals` (src/tools/affiliates-tools.ts)
@@ -114,7 +99,6 @@ These are heuristic compatibility candidates. Verify actual availability and usa
 - `GET /funnels/{param}/pages/count` (src/tools/funnels-tools.ts)
 - `GET /funnels/{param}/redirect` (src/tools/funnels-tools.ts)
 - `GET /links/{param}` (src/tools/links-tools.ts)
-- `GET /notes/{param}` (src/tools/notes-tools.ts)
 - `GET /reporting/ads` (src/tools/reporting-tools.ts)
 - `GET /reporting/agents` (src/tools/reporting-tools.ts)
 - `GET /reporting/appointments` (src/tools/reporting-tools.ts)
@@ -129,9 +113,6 @@ These are heuristic compatibility candidates. Verify actual availability and usa
 - `GET /reporting/sms` (src/tools/reporting-tools.ts)
 - `GET /reputation/links` (src/tools/reputation-tools.ts)
 - `GET /reputation/platforms` (src/tools/reputation-tools.ts)
-- `GET /reputation/review-requests` (src/tools/reputation-tools.ts)
-- `GET /reputation/reviews` (src/tools/reputation-tools.ts)
-- `GET /reputation/reviews/{param}` (src/tools/reputation-tools.ts)
 - `GET /reputation/stats` (src/tools/reputation-tools.ts)
 - `GET /reputation/widget` (src/tools/reputation-tools.ts)
 - `GET /templates/sms` (src/tools/templates-tools.ts)
@@ -170,11 +151,8 @@ These are heuristic compatibility candidates. Verify actual availability and usa
 - `POST /courses/{param}/posts` (src/tools/courses-tools.ts)
 - `POST /courses/{param}/posts/{param}/completion` (src/tools/courses-tools.ts)
 - `POST /funnels/{param}/redirect` (src/tools/funnels-tools.ts)
-- `POST /notes/` (src/tools/notes-tools.ts)
-- `POST /notes/search` (src/tools/notes-tools.ts)
 - `POST /notes/{param}/restore` (src/tools/notes-tools.ts)
 - `POST /reputation/platforms/google/connect` (src/tools/reputation-tools.ts)
-- `POST /reputation/review-requests` (src/tools/reputation-tools.ts)
 - `POST /reputation/reviews/{param}/reply` (src/tools/reputation-tools.ts)
 - `POST /templates/sms` (src/tools/templates-tools.ts)
 - `POST /templates/snippets` (src/tools/templates-tools.ts)
@@ -198,8 +176,6 @@ These are heuristic compatibility candidates. Verify actual availability and usa
 - `PUT /courses/courses-exporter/products/{param}/offers/{param}` (src/tools/courses-tools.ts)
 - `PUT /courses/{param}` (src/tools/courses-tools.ts)
 - `PUT /courses/{param}/posts/{param}` (src/tools/courses-tools.ts)
-- `PUT /notes/{param}` (src/tools/notes-tools.ts)
-- `PUT /notes/{param}/relations` (src/tools/notes-tools.ts)
 - `PUT /reputation/links` (src/tools/reputation-tools.ts)
 - `PUT /reputation/reviews/{param}/reply` (src/tools/reputation-tools.ts)
 - `PUT /reputation/widget` (src/tools/reputation-tools.ts)
@@ -305,4 +281,3 @@ These should be preserved only as aliases/wrappers where useful, with newer offi
 - `POST /contacts/tags/bulk` (src/clients/ghl-api-client.ts)
 - `POST /email-isv/domains` (src/tools/email-isv-tools.ts)
 - `POST /surveys/` (src/tools/survey-tools.ts)
-- `PUT /ad-publishing/facebook/ads-v2` (src/tools/official-spec-endpoints.json)

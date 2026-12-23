@@ -6,12 +6,12 @@
   "officialDocs": {
     "repo": "https://github.com/GoHighLevel/highlevel-api-docs.git",
     "branch": "main",
-    "commit": "0af86a4cbd48c66a4071c7e509d1079f9f10ed17",
-    "tag": "0af86a4",
-    "expectedEndpointReferences": 1221,
-    "expectedUniqueEndpoints": 661,
-    "v3Endpoints": 627,
-    "v2Endpoints": 590
+    "commit": "a9cb995ac98740f23d31d3543d8827b6733e41da",
+    "tag": "a9cb995",
+    "expectedEndpointReferences": 1784,
+    "expectedUniqueEndpoints": 1066,
+    "v3Endpoints": 1008,
+    "v2Endpoints": 772
   },
   "liveDocsSupplemental": {
     "expectedEndpointReferences": 18,
@@ -196,16 +196,16 @@
   ],
   "coverageSurfaces": {
     "currentV3": {
-      "expectedUniqueEndpoints": 661,
-      "expectedCoveredEndpoints": 661
+      "expectedUniqueEndpoints": 1066,
+      "expectedCoveredEndpoints": 1066
     },
     "legacyV2": {
-      "expectedUniqueEndpoints": 590,
-      "expectedCoveredEndpoints": 590
+      "expectedUniqueEndpoints": 758,
+      "expectedCoveredEndpoints": 758
     },
     "dualGenerationUnion": {
-      "expectedUniqueEndpoints": 681,
-      "expectedCoveredEndpoints": 681
+      "expectedUniqueEndpoints": 1071,
+      "expectedCoveredEndpoints": 1071
     }
   },
   "acceptance": {
